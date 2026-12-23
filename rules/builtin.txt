@@ -1,0 +1,143 @@
+! Katsu Browser — built-in starter filter list
+! Format yang didukung: hosts (0.0.0.0 domain / domain polos), aturan jaringan
+! EasyList (||domain^, ||domain/path, $type, $third-party, @@ pengecualian)
+! dan aturan kosmetik (##selector, domain##selector).
+!
+! Ini adalah daftar kurasi bawaan, bukan pengganti EasyList penuh.
+! Import daftar besar lewat file aturan pengguna (lihat `katsu rules`).
+
+! ===================== Domain iklan & pelacak =====================
+0.0.0.0 doubleclick.net
+0.0.0.0 googlesyndication.com
+0.0.0.0 googleadservices.com
+0.0.0.0 google-analytics.com
+0.0.0.0 googletagmanager.com
+0.0.0.0 google-analytics-services.com
+0.0.0.0 2mdn.net
+0.0.0.0 adwords.google.com
+0.0.0.0 amazon-adsystem.com
+0.0.0.0 adnxs.com
+0.0.0.0 ads.yahoo.com
+0.0.0.0 adbrite.com
+0.0.0.0 adcash.com
+0.0.0.0 adform.net
+0.0.0.0 adfox.ru
+0.0.0.0 adhearsal.com
+0.0.0.0 adition.com
+0.0.0.0 adloox.com
+0.0.0.0 admetrica.com
+0.0.0.0 adnetworkperformance.com
+0.0.0.0 adserver.adtech.de
+0.0.0.0 adsrvr.org
+0.0.0.0 adsymptotic.com
+0.0.0.0 adtech.com
+0.0.0.0 bluekai.com
+0.0.0.0 brightroll.com
+0.0.0.0 comscore.com
+0.0.0.0 demdex.net
+0.0.0.0 everesttech.net
+0.0.0.0 exelate.com
+0.0.0.0 gemius.pl
+0.0.0.0 liveintent.com
+0.0.0.0 lytics.com
+0.0.0.0 nielsen.com
+0.0.0.0 quantcast.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 smartadserver.com
+0.0.0.0 tynt.com
+0.0.0.0 yieldmo.com
+0.0.0.0 zedo.com
+0.0.0.0 33across.com
+0.0.0.0 adroll.com
+0.0.0.0 casalemedia.com
+0.0.0.0 criteo.com
+0.0.0.0 criteo.net
+0.0.0.0 taboola.com
+0.0.0.0 outbrain.com
+0.0.0.0 popads.net
+0.0.0.0 adsterra.com
+0.0.0.0 propellerads.com
+0.0.0.0 adskeeper.com
+0.0.0.0 trafficjunky.net
+0.0.0.0 exoclick.com
+0.0.0.0 plugrush.com
+0.0.0.0 a-ads.com
+0.0.0.0 juicyclick.com
+0.0.0.0 valueclick.com
+0.0.0.0 zetapark.com
+0.0.0.0 clickadu.com
+0.0.0.0 hilltopads.com
+0.0.0.0 mgid.com
+0.0.0.0 revcontent.com
+0.0.0.0 feedjit.com
+0.0.0.0 statcounter.com
+0.0.0.0 hotjar.com
+0.0.0.0 mixpanel.com
+0.0.0.0 amplitude.com
+0.0.0.0 segment.io
+0.0.0.0 segment.com
+0.0.0.0 fullstory.com
+0.0.0.0 mouseflow.com
+0.0.0.0 clarity.ms
+0.0.0.0 facebook.net
+0.0.0.0 ads.microsoft.com
+0.0.0.0 bat.bing.com
+0.0.0.0 cdn.optimizely.com
+0.0.0.0 adsafeprotected.com
+0.0.0.0 advertserve.com
+0.0.0.0 adwords-reporting.google.com
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 partner.googleadservices.com
+0.0.0.0 ias.dsmmobile.com
+0.0.0.0 moatads.com
+0.0.0.0 overture.com
+0.0.0.0 pubmatic.com
+0.0.0.0 rubiconproject.com
+0.0.0.0 smartclip.net
+0.0.0.0 spotxchange.com
+0.0.0.0 teads.tv
+0.0.0.0 triplelift.com
+0.0.0.0 undertone.com
+0.0.0.0 videoplaza.io
+0.0.0.0 xandr.com
+0.0.0.0 yieldlab.net
+0.0.0.0 ziffdavis.com
+
+! ===================== Aturan jaringan =====================
+||doubleclick.net^
+||googlesyndication.com^
+||*.2mdn.net^
+||ad.doubleclick.net^
+||pagead2.googlesyndication.com^
+||ads.yahoo.com^$script,image,xmlhttprequest
+||adnxs.com^$third-party
+||amazon-adsystem.com^$third-party
+||criteo.com^$third-party
+||criteo.net^$third-party
+||taboola.com^$third-party
+||outbrain.com^$third-party
+||hotjar.com^$third-party
+||mixpanel.com^$third-party
+||amplitude.com^$third-party
+||segment.io^$third-party
+||fullstory.com^$third-party
+||mouseflow.com^$third-party
+||clarity.ms^$third-party
+||google-analytics.com^$third-party
+||googletagmanager.com^$third-party
+|http://ads.*^$image
+|https://ads.*^$image
+
+! ===================== Aturan kosmetik =====================
+##.ad-banner
+##.ad-unit
+##.ad-placeholder
+##.adsbox
+##.advertisement
+##[data-ad]
+##.google-ads
+##ins.adsbygoogle
+##.ad-container
+##.ad-slot
+##.ad-wrap
+##.adbox
